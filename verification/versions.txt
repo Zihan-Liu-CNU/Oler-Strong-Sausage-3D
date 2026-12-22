@@ -1,0 +1,5 @@
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+OlerBoundary 21807c03609aff74dbe4bc202e37106c7cc8f704
+Kepler sources (vendored in OlerBoundary) d1f95e83e47f054fac3e2f7f0be216213e1c0c13

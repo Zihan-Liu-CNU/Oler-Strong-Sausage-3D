@@ -1,0 +1,14 @@
+Liu.Link.both : Liu.Link.TheoremA ∧ Liu.Link.TheoremB
+
+Oler.weighted_kissing: [propext, Classical.choice, Quot.sound]
+Oler.saturated_scores: [propext, Classical.choice, Quot.sound]
+Liu.Link.theoremA: [propext, Classical.choice, Quot.sound]
+Liu.Link.theoremB: [propext, Classical.choice, Quot.sound]
+Liu.Link.both: [propext, Classical.choice, Quot.sound]
+Liu.Paper.linear_oler: [propext, Classical.choice, Quot.sound]
+Liu.Paper.strong_sausage: [propext, Classical.choice, Quot.sound]
+Liu.Paper.finite_local_balance: [propext, Classical.choice, Quot.sound]
+Liu.Paper.atlas: [propext, Classical.choice, Quot.sound]
+Liu.Paper.rim_system: [propext, Classical.choice, Quot.sound]
+Liu.Link.established: [propext, Classical.choice, Quot.sound]
+Liu.Link.Results.seams: [propext, Classical.choice, Quot.sound]
